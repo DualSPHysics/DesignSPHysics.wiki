@@ -24,7 +24,7 @@ Installing DesignSPHysics is pretty straightforward, but if you have any problem
 ## How to use
 You can check the [Feature Reference](Featurereference) wiki page to learn how the use this software.
 
-If this is also your first time with DualSPHysics (or even with an SPH solver), please also check out the [[concepts|Concepts and clarifications]] section, that explains some things that may seem difficult to understand.
+If this is also your first time with DualSPHysics (or even with an SPH solver), please also check out the [[Concepts and clarifications|concepts]] section, that explains some things that may seem difficult to understand.
 
 ## Development and technical info
 At 22 of June 2017 the development of DesignSPHysics is driven mainly by [Andrés Vieira](http://ndrs.es/) at EPhysLab.
