@@ -1,6 +1,3 @@
-
-# Welcome to DesignSPHysics wiki
-
 **This wiki is currently under construction and probably outdated!**
 
 This page is a reference for using DesignSPHysics. Use the sidebar menu to see the different sections.
