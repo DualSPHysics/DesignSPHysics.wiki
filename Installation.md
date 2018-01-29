@@ -1,6 +1,3 @@
-
-# Installation
-
 This page explains how to install DesignSPHysics in Microsoft Windows and GNU/Linux.
 
 ## Requirements
