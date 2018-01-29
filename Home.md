@@ -19,7 +19,7 @@ However, if you want, DesignSPHysics can run simulations and execute post-proces
 Currently, DesignSPHysics is free to use and can be downloaded from the [official website](http://design.sphysics.org/).
 
 ## Installing
-Installing DesignSPHysics is pretty straightforward, but if you have any problem, check the [[Installation|Installation]] wiki page.
+Installing DesignSPHysics is pretty straightforward, but if you have any problem, check the [Installation](Installation) wiki page.
 
 ## How to use
 You can check the [Feature Reference](Feature-reference) wiki page to learn how the use this software.
@@ -29,7 +29,7 @@ If this is also your first time with DualSPHysics (or even with an SPH solver), 
 ## Development and technical info
 At 22 of June 2017 the development of DesignSPHysics is driven mainly by [Andrés Vieira](http://ndrs.es/) at EPhysLab.
 
-DesignSPHysics is a Macro/ for the parametric 3D modeler //FreeCAD//. Its entirely made in Python 2.7 (with bits of Bash scripting and HTML/CSS for templates) and its meant to be self contained and multiplatform.
+DesignSPHysics is a *Macro* for the parametric 3D modeler *FreeCAD*. Its entirely made in Python 2.7 (with bits of Bash scripting and HTML/CSS for templates) and its meant to be self contained and multiplatform.
 
 This software is tied up to the DualSPHysics suite, as a large part of its functionality is aided with GenCase, DualSPHysics and several post-processing tools.
 
