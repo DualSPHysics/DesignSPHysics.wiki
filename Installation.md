@@ -37,3 +37,15 @@ Now, just execute 'installer' and you should see something like this:
 Just click the Install button and, if everything went fine, you should see a installation complete dialog.
 
 That's it! DesignSPHysics is already installed. Just open FreeCAD and load the macro, and you're ready to go. Check the [Feature Reference](Feature-Reference) page to use the software.
+
+## Manually Install
+
+To install DesignSPHysics manually you need to unzip the installation files ([download them here](http://design.sphysics.org/)) in any folder.
+
+Unpackage release-windows.zip or release-linux.tar.gz, choose 'resource' folder and rename the folder to 'DesignSPHysics'. Then copy the folder to the Mod folder of the FreeCAD installation directory.
+
+By default, for example, in Windows, it is located in %appdata%/FreeCAD/Mod or in Linux in ~/.FreeCAD/Mod
+
+Next open the folder and copy the file DesignSPHysics.FCMacro into the FreeCAD macro directory (%appdata%/FreeCAD/Macro on Windows; ~/.FreeCAD/Macro on GNU/Linux).
+
+That's it! DesignSPHysics is already installed. Just open FreeCAD and load the macro, and you're ready to go. Check the [Feature Reference](Feature-Reference) page to use the software.
