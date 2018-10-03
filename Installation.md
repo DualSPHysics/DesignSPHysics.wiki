@@ -4,7 +4,7 @@ This page explains how to install DesignSPHysics in Microsoft Windows and GNU/Li
 
 For installing you will need:
 
-  * FreeCAD 0.16 or higher: You can download it [in the FreeCAD official webpage](http://www.freecadweb.org/).
+  * FreeCAD 0.17 or higher: You can download it [in the FreeCAD official webpage](http://www.freecadweb.org/).
   * Microsoft Windows XP or higher or a GNU/Linux distribution
   * And, of course, the DesignSPHysics installer. You can find it in the [official website](http://design.sphysics.org/).
 
