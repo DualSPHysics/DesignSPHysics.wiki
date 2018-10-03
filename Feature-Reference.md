@@ -8,7 +8,7 @@ For installing DesignSPHysics is recommended to check out the [Installation](Ins
 
 ## Starting DesignSPHysics
 
-To execute DesignSPHysics you need to have it [Installation](Installation) and your FreeCAD version shoud be **0.16** or higher.
+To execute DesignSPHysics you need to have it [Installation](Installation) and your FreeCAD version shoud be **0.17** or higher.
 
 First of all, open FreeCAD. You should see an start page with no projects opened. Click on the 'Execute Macro' button ![Macro icon](http://design.sphysics.org/wiki/lib/exe/fetch.php?w=30&tok=651660&media=macro-button.png) to open a dialog.
 
