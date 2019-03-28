@@ -24,7 +24,7 @@ You can check the [Feature Reference](Feature-reference) wiki page to learn how 
 If this is also your first time with DualSPHysics (or even with an SPH solver), please also check out the [Concepts and Clarifications](Concepts-and-Clarifications) section, that explains some things that may seem difficult to understand.
 
 ## Development and technical info
-At 22 of June 2017 the development of DesignSPHysics is driven mainly by [Andrés Vieira](http://ndrs.es/) at EPhysLab.
+At 22 of June 2017 the development of DesignSPHysics is driven mainly by [Andrés Vieira](http://ndrs.es/) and currently Lorena Docasar is responsible for maintenance and improvements at EPhysLab.
 
 DesignSPHysics is a *Macro* for the parametric 3D modeler *FreeCAD*. Its entirely made in Python 2.7 (with bits of Bash scripting and HTML/CSS for templates) and its meant to be self contained and multiplatform.
 
@@ -35,7 +35,7 @@ If you want to contribute to the project or help out finding issues or suggestio
 ## Reporting errors and making suggestions
 To report errors and make suggestions you have several ways to do it. The best way to do it is [to post an issue in the GitHub repository](https://github.com/ndrs92/DesignSPHysics/issues), as it is automatically notified into my email and integrated with the version control system. 
 
-You can also send an email to anvieiravazquez@gmail.com or avieira@uvigo.es
+You can also send an email to docasarlorena@gmail.com or lorena.docasar.vazquez@uvigo.es
 
 If it is a suggestion or an interface error (easy to see) you can only send details of the error or suggestion, and if you want an can, provide some screenshots.
 
@@ -48,7 +48,7 @@ Don't forget to specify in detail all that you did to encounter the error or in 
 Thanks for contributing!
 
 ## License
-Copyright (C) 2018 - Andrés Vieira (anvieiravazquez@gmail.com)
+Copyright (C) 2019
 EPHYSLAB Environmental Physics Laboratory, Universidade de Vigo
 EPHYTECH Environmental Physics Technologies
 
