@@ -33,7 +33,7 @@ If you want to contribute to the project or help out finding issues or suggestio
 ## Reporting errors and making suggestions
 To report errors and make suggestions you have several ways to do it. The best way to do it is [to post an issue in the GitHub repository](https://github.com/DualSPHysics/DesignSPHysics/issues), as it is automatically notified into the developers email and integrated with the version control system. 
 
-You can also send an email to avieira@uvigo.es or anvieiravazquez@uvigo.es
+You can also send an email to avieira@uvigo.es.
 
 If you find a bug or a feature you would like to see improven or replace please try to send all the possible information (like the error details or some screenshots/descriptions on how something could be improved) so it's easier for us to understand.
 
